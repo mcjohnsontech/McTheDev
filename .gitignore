@@ -1,0 +1,16 @@
+# Local-only files: not part of the site
+_backup/
+.document-preview
+AdvancedEngineeringMathematics.pdf
+*.docx
+Portfolio*.png
+.env*
+.vercel/
+.netlify/
+node_modules/
+
+# Superseded assets
+assets/css/styles.css
+assets/css/styles.v2.css
+assets/js/main.js
+assets/img/favicon.svg
