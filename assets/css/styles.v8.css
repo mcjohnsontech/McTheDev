@@ -75,7 +75,7 @@ main { overflow-x: clip; }
 /* HERO */
 .hero { position: relative; overflow: hidden; background: var(--lav); padding: clamp(2.5rem, 4.5vw, 4.5rem) 0 clamp(15rem, 24vw, 19rem); }
 .hero__body { position: relative; z-index: 1; }
-.kicker { font: 500 1rem var(--font-mono); color: var(--violet); }
+.kicker { font: 500 1rem/1.5 var(--font-mono); color: var(--violet); }
 .hero__title { margin-top: 1rem; font-size: clamp(4rem, 20vw, 8rem); line-height: .86; letter-spacing: -.01em; }
 .hero__title > span { display: block; }
 .outline { color: transparent; -webkit-text-stroke: 2px var(--night); }
